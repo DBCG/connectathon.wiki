@@ -10,3 +10,8 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 * Test Data and Content: [https://github.com/DBCG/connectathon](https://github.com/DBCG/connectathon)
 * [Colorectal Cancer Screening Measure Walkthrough](COL-Measure-Walkthrough)
 
+## References
+* [FHIR STU3](http://hl7.org/fhir/STU3)
+* [FHIR R4](http://hl7.org/fhir/R4)
+* [Clinical Quality Language](http://cql.hl7.org)
+* [Quality Reporting in FHIR](http://hl7.org/fhir/R4/clinicalreasoning-quality-reporting.html)
