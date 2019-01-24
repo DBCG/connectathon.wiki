@@ -15,3 +15,4 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 * [FHIR R4](http://hl7.org/fhir/R4)
 * [Clinical Quality Language](http://cql.hl7.org)
 * [Quality Reporting in FHIR](http://hl7.org/fhir/R4/clinicalreasoning-quality-reporting.html)
+* [HEDIS Implementation Guide](http://build.fhir.org/ig/cqframework/hedis-ig)
