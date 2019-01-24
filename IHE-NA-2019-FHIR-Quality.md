@@ -16,3 +16,7 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 * [Clinical Quality Language](http://cql.hl7.org)
 * [Quality Reporting in FHIR](http://hl7.org/fhir/R4/clinicalreasoning-quality-reporting.html)
 * [HEDIS Implementation Guide](http://build.fhir.org/ig/cqframework/hedis-ig)
+
+## IHE Profiles
+* [Query for Existing Data for Mobile](https://wiki.ihe.net/index.php/Query_for_Existing_Data_for_Mobile)
+* [Aggregate Data Exchange - HIV](https://wiki.ihe.net/index.php/Aggregate_Data_Exchange_-_HIV)
