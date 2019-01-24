@@ -24,3 +24,4 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 ## IHE Profiles
 * [Query for Existing Data for Mobile](https://wiki.ihe.net/index.php/Query_for_Existing_Data_for_Mobile)
 * [Aggregate Data Exchange - HIV](https://wiki.ihe.net/index.php/Aggregate_Data_Exchange_-_HIV)
+* [Aggregate Data Exchange - HIV - Public Comment Content](https://www.ihe.net/uploadedFiles/Documents/QRPH/IHE_QRPH_Suppl_ADX_HIV_Rev1.0_PC_2018-05-29.pdf)
