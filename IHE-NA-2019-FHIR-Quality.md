@@ -8,12 +8,5 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 
 * HAPI Dashboard for the CQF Ruler: https://fire-pit.mihin.org/cqf-ruler/
 * Test Data and Content: [https://github.com/DBCG/connectathon](https://github.com/DBCG/connectathon)
-
-## Topics
-* Measure Representation in FHIR
-* Measure Evaluation with CQF Ruler
-* Colorectal Cancer Screening Measure Walkthrough
-* An Approach to ADX Using FHIR for Public Health Reporting
-* Medication Reconciliation Post Discharge Measure
-* Opioid Overuse Potential Measure
+* [Colorectal Cancer Screening Measure Walkthrough](COL-Measure-Walkthrough)
 
