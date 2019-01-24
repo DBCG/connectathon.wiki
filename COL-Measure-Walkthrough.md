@@ -18,7 +18,7 @@ For the numerator, the measure is looking for evidence of a colorectal cancer sc
 
 This value set is available from terminology servers, and can also be loaded locally for offline evaluation. The request for procedures in this value set for this patient returns results:
 
-[Observation in the FOBT value set](https://fire-pit.mihin.org/cqf-ruler/baseDstu3/Procedure?patient=Patient-406&code:in=2.16.840.1.113883.3.464.1004.1093.41)
+[Procedure in the FOBT value set](https://fire-pit.mihin.org/cqf-ruler/baseDstu3/Procedure?patient=Patient-406&code:in=2.16.840.1.113883.3.464.1004.1093.41)
 
 As a result, the patient is in the numerator, as seen in the result of evaluating the measure:
 
