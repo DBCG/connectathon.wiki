@@ -9,6 +9,7 @@ The Ring of FHIR set up for this event has a CQF Ruler, a reference implementati
 * HAPI Dashboard for the CQF Ruler: https://fire-pit.mihin.org/cqf-ruler/
 * Test Data and Content: [https://github.com/DBCG/connectathon](https://github.com/DBCG/connectathon)
 * [Colorectal Cancer Screening Measure Walkthrough](COL-Measure-Walkthrough)
+* [Quality Measure Evaluation](https://github.com/DBCG/connectathon/blob/master/docs/Quality%20Measure%20Evaluation.pptx)
 
 ## References
 * [FHIR STU3](http://hl7.org/fhir/STU3)
