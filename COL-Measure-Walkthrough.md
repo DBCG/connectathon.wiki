@@ -14,7 +14,7 @@ The Measure resource specifies which CQL expressions to use for the various popu
 
 For the numerator, the measure is looking for evidence of a colorectal cancer screening. This is determined by looking for various types of screening procedures and tests, such as FOBT, that have a code in a value set of known FOBT observation codes:
 
-[FOBT Value Set](http://connectathon22.alphora.com/cqf-ruler/baseDstu3/ValueSet/2.16.840.1.113883.3.464.1004.1093.41)
+[FOBT Value Set](http://connectathon22.alphora.com/cqf-ruler/baseDstu3/ValueSet/2.16.840.1.113883.3.464.1004.1093)
 
 This value set is available from terminology servers, and can also be loaded locally for offline evaluation. The request for procedures in this value set for this patient returns results:
 
