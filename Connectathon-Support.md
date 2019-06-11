@@ -1,6 +1,6 @@
 Docker container with pre-loaded CQF Ruler:
 
-docker run -p 8080:8080 harmoniqctathon-22-preloaded
+docker run -p 8080:8080 harmoniq:connectathon-22-preloaded
 
 Instance of that container:
 
