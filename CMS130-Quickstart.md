@@ -22,7 +22,7 @@ Use an HTTP client to load the following Measure resource into your local cqf-ru
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to post Library Content for CMS130**
+## **How to load Library Content for CMS130**
 
 Use an HTTP client to load the following Bundle and Library resource into your local cqf-ruler instance:
 
@@ -38,7 +38,7 @@ Library Request:
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to post Patient Data for CMS130**
+## **How to load Patient Data for CMS130**
 
 Use an HTTP client to load the following Bundles into your local cqf-ruler instance:
 
