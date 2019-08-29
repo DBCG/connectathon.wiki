@@ -1,6 +1,6 @@
 # ****Connectathon Quickstart****
 
-## **How to run the cqf-ruler:**
+## **How to run the cqf-ruler**
 
 The CQF Ruler is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
@@ -14,7 +14,7 @@ You can change the port with the jetty.http.port property:
 
 `mvn -Djetty.http.port=8081 jetty:run`
 
-## **How to load Measure Content for CMS130:**
+## **How to load Measure Content for CMS130**
 
 Use an HTTP client to load the following Measure resource into your local cqf-ruler instance:
 
@@ -24,7 +24,7 @@ Use an HTTP client to load the following Measure resource into your local cqf-ru
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to post Library Content for CMS130:**
+## **How to post Library Content for CMS130**
 
 Use an HTTP client to load the following Bundle and Library resource into your local cqf-ruler instance:
 
@@ -40,7 +40,7 @@ Library Request:
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to post Patient Data for CMS130:**
+## **How to post Patient Data for CMS130**
 
 Use an HTTP client to load the following Bundles into your local cqf-ruler instance:
 
@@ -53,7 +53,7 @@ Bundle Request:
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to Evaluate CMS130:**
+## **How to Evaluate CMS130**
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
