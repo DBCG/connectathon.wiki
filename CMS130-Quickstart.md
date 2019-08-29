@@ -24,7 +24,6 @@ Use an HTTP client to load the following Measure resource into your local cqf-ru
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-
 ## **How to post Library Content for CMS130:**
 
 Use an HTTP client to load the following Bundle and Library resource into your local cqf-ruler instance:
@@ -39,6 +38,8 @@ Bundle Request:
 Library Request:
 `PUT: http://localhost:8080/cqf-ruler/baseDstu3/Library/library-exm130-FHIR3`
 
+For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
+
 ## **How to post Patient Data for CMS130:**
 
 Use an HTTP client to load the following Bundles into your local cqf-ruler instance:
@@ -49,6 +50,8 @@ Use an HTTP client to load the following Bundles into your local cqf-ruler insta
 
 Bundle Request:
 `Post: http://localhost:8080/cqf-ruler/baseDstu3`
+
+For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
 ## **How to Evaluate CMS130:**
 
