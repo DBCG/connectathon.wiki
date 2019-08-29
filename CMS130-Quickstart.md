@@ -44,9 +44,9 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 
 Use an HTTP client to load the following Bundles into your local cqf-ruler instance:
 
-[CMS130 STU3 Test - In.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/CMS130%20STU3%20Test%20-%20In.json)
+[CMS130 STU3 Test - In.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/CMS130%20STU3%20Test%20-%20(%2B)N%20(%2B)D.json)
 
-[CMS130 STU3 Test - Out.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/CMS130%20STU3%20Test%20-%20Out.json)
+[CMS130 STU3 Test - Out.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/CMS130%20STU3%20Test%20-%20(-)N%20(%2B)D.json)
 
 Bundle Request:
 `Post: http://localhost:8080/cqf-ruler/baseDstu3`
