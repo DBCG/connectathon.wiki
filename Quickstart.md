@@ -45,6 +45,9 @@ Pre-requisites:
 Run the following command in docker:
 docker run -p 8080:8080 contentgroup/cqf-ruler
 
+After running that command a CQF Ruler container will be available at the default endpoint:
+http://localhost:8080/cqf-ruler
+
 ## **Option 3: Bring your own FHIR server**
 
 FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir/measure-operation-evaluate-measure.html)
