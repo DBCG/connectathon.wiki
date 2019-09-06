@@ -43,10 +43,12 @@ Pre-requisites:
     * https://hub.docker.com/
 
 Run the following command in docker:
-docker run -p 8080:8080 contentgroup/cqf-ruler
+
+`docker run -p 8080:8080 contentgroup/cqf-ruler`
 
 After running that command a CQF Ruler container will be available at the default endpoint:
-http://localhost:8080/cqf-ruler
+
+`http://localhost:8080/cqf-ruler`
 
 ## **Option 3: Bring your own FHIR server**
 
