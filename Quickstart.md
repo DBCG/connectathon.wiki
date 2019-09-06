@@ -1,4 +1,28 @@
-## **How to run the cqf-ruler**
+# **Introduction**
+
+This Quickstart can be used to:
+1. Start a FHIR server 
+    * Clone and run cqf-ruler locally
+    * Start a cqf-ruler docker container
+    * Bring your own FHIR server
+2. Load and Run content on FHIR Server
+    * CMS130 is used as an example in this Quickstart
+
+**Note:** Requests can be submitted via any tool or client that allows you to interact with an HTTP API. One popular client is Postman, available at https://www.getpostman.com/. 
+
+# Start a FHIR Server
+
+## **Option 1: Clone and run cqf-ruler locally**
+
+Pre-requisites:
+* Java JDK installed 
+    * https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html
+* Apache Maven installed 
+    * https://maven.apache.org/install.html
+* Maven Jetty plugin installed 
+    * https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html
+* Clone CQF Ruler 
+    * https://github.com/DBCG/cqf-ruler
 
 The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
@@ -12,9 +36,24 @@ You can change the port with the jetty.http.port property:
 
 `mvn -Djetty.http.port=8081 jetty:run`
 
+## **Option 2: Start a cqf-ruler docker container**
+
+Pre-requisites:
+* Docker installed 
+    * https://hub.docker.com/
+
+Run the following command in docker:
+docker run -p 8080:8080 contentgroup/cqf-ruler
+
+## **Option 3: Bring your own FHIR server**
+
+FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir/measure-operation-evaluate-measure.html)
+
+# Load and Execute Content
+
 ## **How to load Measure Content for CMS130**
 
-Use an HTTP client to load the following Measure resource into your local cqf-ruler instance:
+Use an HTTP client (such as Postman) to load the following Measure resource into your local cqf-ruler instance:
 
 [measure-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm130-FHIR.json)
 
