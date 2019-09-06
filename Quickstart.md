@@ -56,6 +56,8 @@ FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir
 
 # Load and Execute Content
 
+These steps can be performed for any Measure. We'll be using the exm130 measure as an example.
+
 ## **How to load Measure Content for CMS130**
 
 Use an HTTP client (such as Postman) to load the following Measure resource into your local cqf-ruler instance:
