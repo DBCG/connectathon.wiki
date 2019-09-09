@@ -58,16 +58,6 @@ FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir
 
 These steps can be performed for any Measure. We'll be using the exm130 measure as an example.
 
-## **How to load Measure Content for CMS130**
-
-Use an HTTP client (such as Postman) to load the following Measure resource into your local cqf-ruler instance:
-
-[measure-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm130-FHIR.json)
-
-`PUT: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3`
-
-For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
-
 ## **How to load Library Content for CMS130**
 
 Use an HTTP client to load the following Bundle and Library resource into your local cqf-ruler instance:
@@ -81,6 +71,16 @@ Bundle Request:
 
 Library Request:
 `PUT: http://localhost:8080/cqf-ruler/baseDstu3/Library/library-exm130-FHIR3`
+
+For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
+
+## **How to load Measure Content for CMS130**
+
+Use an HTTP client (such as Postman) to load the following Measure resource into your local cqf-ruler instance:
+
+[measure-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm130-FHIR.json)
+
+`PUT: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
