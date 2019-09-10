@@ -82,9 +82,9 @@ Use an HTTP client (such as Postman) to load the following Bundle into your loca
 
 `POST: http://localhost:8080/cqf-ruler/baseDstu3`
 
-Run the following command to update the Code Systems:
+Run the following script to update the Code Systems:
 
-[updatecodesystems.sh](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/updatecodesystems.sh)
+[Script to update Code Systems](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/updatecodesystems.sh)
 
 `./updatecodesystems.sh`
 
