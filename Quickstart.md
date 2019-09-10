@@ -82,7 +82,7 @@ Use an HTTP client (such as Postman) to load the following Bundle into your loca
 
 `POST: http://localhost:8080/cqf-ruler/baseDstu3`
 
-Use an HTTP client (such as Postman) to execute the following to update the Code Systems in your local cqf-ruler instance:
+Use an HTTP client (such as Postman) to execute the updateCodeSystems operation to update the Code Systems in your local cqf-ruler instance:
 
 `GET: http://localhost:8080/cqf-ruler/baseDstu3/$updateCodeSystems`
 
