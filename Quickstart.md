@@ -78,7 +78,7 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 
 Use an HTTP client (such as Postman) to load the following Bundle into your local cqf-ruler instance:
 
-[valuesets-bundle-exm130-FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm130-FHIR3.json)
+[valuesets-bundle-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm130-FHIR.json)
 
 `POST: http://localhost:8080/cqf-ruler/baseDstu3`
 
