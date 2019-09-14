@@ -156,6 +156,7 @@ The options are:
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
 124
+
 Patient out test (not included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm124-FHIR3/$evaluate-measure?patient=5649e34d-df03-498f-9c82-4087bb5a2a46-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
@@ -164,6 +165,7 @@ Patient in test (included in measure numerator):
 
 
 125
+
 Patient out test (not included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm125-FHIR3/$evaluate-measure?patient=cbb3375f-0962-4f31-8681-c7e6f29968dd-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
@@ -172,6 +174,7 @@ Patient in test (included in measure numerator):
 
 
 165
+
 Patient out test (not included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm165-FHIR3/$evaluate-measure?patient=f4bd2b01-bf58-494b-85be-842e4961a3a5-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
