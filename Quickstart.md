@@ -131,9 +131,9 @@ Denominator Exclusion: false (count 0)
 
 ## **How to Evaluate Other Measures**
 
-Follow the same steps above to load content for other measures and evaluate.  
+Follow the same steps above to run other measures. 
 
-You don't have to repeat the first step, "Bundle with common libraries".  For the other steps, just replace the measure number with the measure you would like to run.
+Except the first step, "Bundle with common libraries".  You don't have to repeat that one.  For the other steps, just replace the measure number with the measure you would like to run.
 
 The options are:
 124
