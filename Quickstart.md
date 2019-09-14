@@ -30,7 +30,7 @@ The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded 
 
 After running that command the CQF Ruler will be available at the default endpoint: 
 
-`http://localhost:8080/cqf-ruler`
+`http://localhost:8080/cqf-ruler-dstu3`
 
 You can change the port with the jetty.http.port property:
 
