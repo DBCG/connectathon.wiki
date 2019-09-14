@@ -65,12 +65,12 @@ Use an HTTP client to load the following Bundle and Library resource into your l
 [Bundle with common libraries](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/common-library-bundle.json)
 
 Bundle Request:
-`POST: http://localhost:8080/cqf-ruler/baseDstu3`
+`POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
 
 [library-exm130-FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/library-exm130-FHIR3.json)
 
 Library Request:
-`PUT: http://localhost:8080/cqf-ruler/baseDstu3/Library/library-exm130-FHIR3`
+`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
@@ -80,11 +80,11 @@ Use an HTTP client (such as Postman) to load the following Bundle into your loca
 
 [valuesets-bundle-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm130-FHIR.json)
 
-`POST: http://localhost:8080/cqf-ruler/baseDstu3`
+`POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
 
 Use an HTTP client (such as Postman) to execute the updateCodeSystems operation to update the Code Systems in your local cqf-ruler instance:
 
-`GET: http://localhost:8080/cqf-ruler/baseDstu3/$updateCodeSystems`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/$updateCodeSystems`
 
 ## **How to load Measure Content for CMS130**
 
@@ -92,7 +92,7 @@ Use an HTTP client (such as Postman) to load the following Measure resource into
 
 [measure-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm130-FHIR.json)
 
-`PUT: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3`
+`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
@@ -103,7 +103,7 @@ Use an HTTP client to load the following Bundle into your local cqf-ruler instan
 [cms130-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms130-STU3-both.json)
 
 Bundle Request:
-`Post: http://localhost:8080/cqf-ruler/baseDstu3`
+`Post: http://localhost:8080/cqf-ruler-dstu3/fhir`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
@@ -112,7 +112,7 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
 Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
