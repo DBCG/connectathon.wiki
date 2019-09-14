@@ -117,18 +117,26 @@ Patient out test (not included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
+
 Initial Population: true (count: 1)
+
 Numerator: false (count 0)
+
 Denominator: true (count 1)
+
 Denominator Exclusion: false (count 0)
 
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
+
 Initial Population: true (count: 1)
+
 Numerator: true (count 1)
+
 Denominator: true (count 1)
+
 Denominator Exclusion: false (count 0)
 
 ## **How to Evaluate Other Measures**
@@ -139,7 +147,9 @@ You don't have to repeat the first step, "Bundle with common libraries".  For th
 
 The options are:
 124
+
 125
+
 165
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
