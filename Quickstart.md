@@ -56,7 +56,11 @@ FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir
 
 # Load and Execute Content
 
-These steps can be performed for any Measure. We'll be using the exm130 measure as an example.
+These steps can be performed for any Measure. We'll be using the exm130 measure as an example.  Don't forget to set the Body Content Type to "JSON (application/json)" when doing a PUT or a POST.  You'll get an error like the following if you have the wrong Content Type:
+
+'Incorrect Content-Type header value of \"text/plain\" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation'
+
+## **How to load Library Content for CMS130**
 
 ## **How to load Library Content for CMS130**
 
@@ -70,7 +74,7 @@ Bundle Request:
 [EXM130_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM130_FHIR3.json)
 
 Library Request:
-`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3`
+`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3T`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
@@ -131,9 +135,9 @@ Denominator Exclusion: false (count 0)
 
 ## **How to Evaluate Other Measures**
 
-Follow the same steps above to run other measures. 
+Follow the same steps above to load content for other measures and evaluate.  
 
-Except the first step, "Bundle with common libraries".  You don't have to repeat that one.  For the other steps, just replace the measure number with the measure you would like to run.
+You don't have to repeat the first step, "Bundle with common libraries".  For the other steps, just replace the measure number with the measure you would like to run.
 
 The options are:
 124
