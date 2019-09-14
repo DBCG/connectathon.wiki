@@ -111,8 +111,56 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+The expected result is:
+Initial Population: true (count: 1)
+Numerator: false (count 0)
+Denominator: true (count 1)
+Denominator Exclusion: false (count 0)
+
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
+The expected result is:
+Initial Population: true (count: 1)
+Numerator: true (count 1)
+Denominator: true (count 1)
+Denominator Exclusion: false (count 0)
+
+## **How to Evaluate Other Measures**
+
+Follow the same steps above to load content for other measures and evaluate.  
+
+You don't have to repeat the first step, "Bundle with common libraries".  For the other steps, just replace the measure number with the measure you would like to run.
+
+The options are:
+124
+125
+165
+
+In addition to replacing the measure number, you also need to specify different patients when running the tests:
+
+124
 Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm124-FHIR3/$evaluate-measure?patient=5649e34d-df03-498f-9c82-4087bb5a2a46-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm124-FHIR3/$evaluate-measure?patient=98ce13ee-450b-43ca-9fbe-08b05999532b-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+
+125
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm125-FHIR3/$evaluate-measure?patient=cbb3375f-0962-4f31-8681-c7e6f29968dd-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm125-FHIR3/$evaluate-measure?patient=e57e9bae-ee0e-4374-9453-d185a74800ab-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+
+165
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm165-FHIR3/$evaluate-measure?patient=f4bd2b01-bf58-494b-85be-842e4961a3a5-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm165-FHIR3/$evaluate-measure?patient=bc4159a4-6ff2-4a5b-be3a-d9c4778642c2-1&periodStart=2019-01-01&periodEnd=2019-12-31`
