@@ -72,7 +72,7 @@ Bundle Request:
 [EXM130_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM130_FHIR3.json)
 
 Library Request:
-`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3T`
+`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
