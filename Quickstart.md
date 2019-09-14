@@ -56,9 +56,9 @@ FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir
 
 # Load and Execute Content
 
-These steps can be performed for any Measure. We'll be using the exm130 measure as an example.  Don't forget to set the Body Content Type to "JSON (application/json)" when doing a PUT or a POST.  You'll get an error like the following if you have the wrong Content Type:
+These steps can be performed for any Measure. We'll be using the exm130 measure as an example.  Don't forget to set the Body Content-Type to "JSON (application/json)" when doing a PUT or a POST.  You'll get an error like the following if you have the wrong Content-Type:
 
-'Incorrect Content-Type header value of \"text/plain\" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation'
+`Incorrect Content-Type header value of "text/plain" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation`
 
 ## **How to load Library Content for CMS130**
 
