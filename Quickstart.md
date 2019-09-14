@@ -67,7 +67,7 @@ Use an HTTP client to load the following Bundle and Library resource into your l
 Bundle Request:
 `POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
 
-[library-exm130-FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/library-exm130-FHIR3.json)
+[EXM130_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM130_FHIR3.json)
 
 Library Request:
 `PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3`
