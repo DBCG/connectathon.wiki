@@ -26,7 +26,7 @@ Pre-requisites:
 
 The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
-`mvn jetty:run`
+`mvn jetty:run -am --projects cqf-ruler-dstu3`
 
 After running that command the CQF Ruler will be available at the default endpoint: 
 
