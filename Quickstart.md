@@ -48,7 +48,7 @@ Run the following command in docker:
 
 After running that command a CQF Ruler container will be available at the default endpoint:
 
-`http://localhost:8080/cqf-ruler`
+`http://localhost:8080/cqf-ruler-dstu3`
 
 ## **Option 3: Bring your own FHIR server**
 
