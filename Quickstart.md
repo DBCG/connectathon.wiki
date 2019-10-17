@@ -147,54 +147,54 @@ You don't have to repeat the first step, "Bundle with common libraries".  For th
 
 The options are:
 
-## 124
+###124
 
-### Library: 
+* Library: 
 
 [EXM124_FHIR3.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM124_FHIR3.json)
 
-### Measure:
+* Measure:
 [measure-exm124-FHIR.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
 
-### Patient Data:
+* Patient Data:
 [cms124-STU3-both.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms124-STU3-both.json)
 
-## 125
+### 125
 
-### Libarary:
+* Library:
 
 [EXM125_FHIR3.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM125_FHIR3.json)
 
 
-### Measure:
+* Measure:
 
 [measure-exm125-FHIR.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm125-FHIR.json)
 
 
-### Patient Data:
+* Patient Data:
 
 [cms125-STU3-both.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms125-STU3-both.json)
 
-## 165
+### 165
 
-### Library:
+* Library:
 
 [EXM165_FHIR3.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM165_FHIR3.json)
 
-### Measure:
+* Measure:
 
 [measure-exm165-FHIR.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm165-FHIR.json)
 
 
-### Patient Data:
+* Patient Data:
 
 [cms165-STU3-both.json]
 (https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms165-STU3-both.json)
