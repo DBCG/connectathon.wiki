@@ -155,7 +155,7 @@ The options are:
 
 * Measure: [measure-exm124-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
 
-* Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms124-STU3-both.json)
+* Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM124/cms124-STU3-both.json)
 
 ### 125
 
@@ -165,7 +165,7 @@ The options are:
 
 * Measure: [measure-exm125-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm125-FHIR.json)
 
-* Patient Data: [cms125-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms125-STU3-both.json)
+* Patient Data: [cms125-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM125/cms125-STU3-both.json)
 
 ### 165
 
@@ -175,7 +175,7 @@ The options are:
 
 * Measure: [measure-exm165-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm165-FHIR.json)
 
-* Patient Data: [cms165-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms165-STU3-both.json)
+* Patient Data: [cms165-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM165/cms165-STU3-both.json)
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
