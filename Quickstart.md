@@ -161,6 +161,8 @@ The options are:
 
 * Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM124/cms124-STU3-both.json)
 
+* Expected Results: [cms124-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-numer.json), [cms124-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-denom.json)
+
 ### 125
 
 * Library: [EXM125_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM125_FHIR3.json)
