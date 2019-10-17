@@ -118,6 +118,8 @@ Patient out test (not included in measure numerator):
 
 The expected result is:
 
+[cms130-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM130/cms130-STU3-numer.json)
+
 Initial Population: true (count: 1)
 
 Numerator: false (count 0)
@@ -130,6 +132,8 @@ Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
+
+[cms130-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM130/cms130-STU3-denom.json)
 
 Initial Population: true (count: 1)
 
