@@ -148,9 +148,17 @@ You don't have to repeat the first step, "Bundle with common libraries".  For th
 The options are:
 
 124
-[EXM124_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM124_FHIR3.json)
-[measure-exm124-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
-[cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms124-STU3-both.json)
+Library: 
+[EXM124_FHIR3.json]
+(https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM124_FHIR3.json)
+
+Measure:
+[measure-exm124-FHIR.json]
+(https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
+
+Patient Data:
+[cms124-STU3-both.json]
+(https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms124-STU3-both.json)
 
 125
 [EXM125_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM125_FHIR3.json)
