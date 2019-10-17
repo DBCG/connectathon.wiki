@@ -113,7 +113,7 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
-*Patient "out" test (not included in measure numerator):
+* Patient "out" test (not included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
@@ -128,7 +128,7 @@ Denominator: true (count 1)
 
 Denominator Exclusion: false (count 0)
 
-*Patient "in" test (included in measure numerator):
+* Patient "in" test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
