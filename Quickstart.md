@@ -102,7 +102,7 @@ For more information on how to load resources into the cqf-ruler, refer to the f
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[cms130-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM130/cms130-STU3-both.json)
+[cms130-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM130_FHIR3-7.2.000/cms130-STU3-both.json)
 
 Bundle Request:
 `Post: http://localhost:8080/cqf-ruler-dstu3/fhir`
@@ -159,7 +159,7 @@ The options are:
 
 * Measure: [measure-exm124-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
 
-* Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM124/cms124-STU3-both.json)
+* Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM124_FHIR3-7.2.000/cms124-STU3-both.json)
 
 * Expected Results: [cms124-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-numer.json), [cms124-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-denom.json)
 
@@ -171,7 +171,7 @@ The options are:
 
 * Measure: [measure-exm125-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm125-FHIR.json)
 
-* Patient Data: [cms125-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM125/cms125-STU3-both.json)
+* Patient Data: [cms125-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM125_FHIR3-7.2.000/cms125-STU3-both.json)
 
 * Expected Results: [cms125-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM125/cms125-STU3-numer.json), [cms125-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM125/cms125-STU3-denom.json)
 
@@ -183,7 +183,7 @@ The options are:
 
 * Measure: [measure-exm165-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm165-FHIR.json)
 
-* Patient Data: [cms165-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/fhir3/EXM165/cms165-stu3-both.json)
+* Patient Data: [cms165-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM165_FHIR3-8.5.000/cms165-stu3-both.json)
 
 * Expected Results: [cms165-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM165/cms165-STU3-numer.json), [cms165-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM165/cms165-STU3-denom.json)
 
