@@ -80,10 +80,12 @@ The bundle linked above includes:
 
 To view the loaded resources, use an HTTP client to issue the following requests:
 
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000`
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-EXM130-FHIR3-7.2.000`
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/ValueSet`
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/MeasureReport`
+```
+GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000
+GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-EXM130-FHIR3-7.2.000
+GET: http://localhost:8080/cqf-ruler-dstu3/fhir/ValueSet
+GET: http://localhost:8080/cqf-ruler-dstu3/fhir/MeasureReport
+```
 
 ## **Ensuring Terminology Content is consistent for CMS130**
 
