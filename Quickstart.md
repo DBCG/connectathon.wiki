@@ -60,65 +60,49 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 `Incorrect Content-Type header value of "text/plain" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation.`
 
-## **How to load Library Content for CMS130**
+## **How to load Content for CMS130**
 
-Use an HTTP client to load the following Bundle and Library resource into your local cqf-ruler instance:
+Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[Bundle with common libraries](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/common-library-bundle.json)
+[EXM130 Bundle](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/https://github.com/DBCG/connectathon/wiki/Quickstart)
 
 Bundle Request:
 `POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
 
-[EXM130_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM130_FHIR3.json)
-
-Library Request:
-`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-exm130-FHIR3`
-
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
-## **How to load Terminology Content for CMS130**
+The bundle linked above includes:
+* The [Measure]() resource for the definition of the EXM130 eCQM
+* The [Primary Library]() resource for the population criteria of the EXM130 eCQM
+* Dependent libraries referenced by the Primary Library necessary to evaluate the population criteria
+* ValueSet resources referenced by the primary library or any dependent libraries necessary to evaluate the population criteria
+* Test Cases in the form of MeasureReport and example patient data resources
 
-Use an HTTP client (such as Postman) to load the following Bundle into your local cqf-ruler instance:
+To view the loaded resources, use an HTTP client to issue the following requests:
 
-[valuesets-bundle-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm130-FHIR.json)
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-EXM130-FHIR3-7.2.000`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/ValueSet`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/MeasureReport`
 
-`POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
+## **Ensuring Terminology Content is consistent for CMS130**
+
+The CQF Ruler uses the build-in terminology server in the HAPI FHIR reference implementation to support terminology evaluation used by the measure reporting. To ensure this terminology server has the information it needs for code systems referenced by the value sets used, the CQF Ruler has an updateCodeSystems operation.
 
 Use an HTTP client (such as Postman) to execute the updateCodeSystems operation to update the Code Systems in your local cqf-ruler instance:
 
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/$updateCodeSystems`
-
-## **How to load Measure Content for CMS130**
-
-Use an HTTP client (such as Postman) to load the following Measure resource into your local cqf-ruler instance:
-
-[measure-exm130-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm130-FHIR.json)
-
-`PUT: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3`
-
-For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
-
-## **How to load Patient Data for CMS130**
-
-Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
-
-[cms130-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM130_FHIR3-7.2.000/cms130-STU3-both.json)
-
-Bundle Request:
-`Post: http://localhost:8080/cqf-ruler-dstu3/fhir`
-
-For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
 ## **How to Evaluate CMS130**
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
 * Patient "out" test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=18019e78-0582-464d-8584-335dc7ba4f95-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=denom-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
-[cms130-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM130/cms130-STU3-numer.json)
+[measurereport-EXM130-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/denom-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-denom.json)
 
 Initial Population: true (count: 1)
 
@@ -129,11 +113,11 @@ Denominator: true (count 1)
 Denominator Exclusion: false (count 0)
 
 * Patient "in" test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=a7720bd3-49ab-4b22-aa05-1ed0f8a16d29-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=numer-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
-[cms130-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM130/cms130-STU3-denom.json)
+[cms130-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-numer.json)
 
 Initial Population: true (count: 1)
 
@@ -145,72 +129,70 @@ Denominator Exclusion: false (count 0)
 
 ## **How to Evaluate Other Measures**
 
-Follow the same steps above to load content for other measures and evaluate.  
-
-You don't have to repeat the first step, "Bundle with common libraries".  For the other steps, just replace the measure number with the measure you would like to run.
+Follow the same steps above to load content for other measures and evaluate.  To evaluate for other measures, just replace the measure number with the measure you would like to run and the id of the test patient for the test case.
 
 The options are:
 
 ### 124
 
-* Library: [EXM124_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM124_FHIR3.json)
+* Bundle: [EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM124_FHIR3-7.2.000/EXM124_FHIR3-7.2.000-bundle.json)
 
-* Valueset: [valuesets-bundle-exm124-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm124-FHIR.json)
+* Denominator Test Case: [denom-EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/denom-EXM124-FHIR3/Patient/denom-EXM124-FHIR3.json)
 
-* Measure: [measure-exm124-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm124-FHIR.json)
+* Numerator Test Case: [numer-EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/numer-EXM124-FHIR3/Patient/numer-EXM124-FHIR3.json)
 
-* Patient Data: [cms124-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM124_FHIR3-7.2.000/cms124-STU3-both.json)
+* Expected Denominator Results: [measurereport-EXM124-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/denom-EXM124-FHIR3/measurereport-EXM124-FHIR3-7.2.000-denom.json)
 
-* Expected Results: [cms124-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-numer.json), [cms124-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM124/cms124-STU3-denom.json)
+* Expected Numerator Results: [measurereport-EXM124-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/numer-EXM124-FHIR3/measurereport-EXM124-FHIR3-7.2.000-numer.json
 
 ### 125
 
-* Library: [EXM125_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM125_FHIR3.json)
+* Bundle: [EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM125_FHIR3-7.2.000/EXM125_FHIR3-7.2.000-bundle.json)
 
-* Valueset: [valuesets-bundle-exm125-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm125-FHIR.json)
+* Denominator Test Case: [denom-EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/denom-EXM125-FHIR3/Patient/denom-EXM125-FHIR3.json)
 
-* Measure: [measure-exm125-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm125-FHIR.json)
+* Numerator Test Case: [numer-EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/numer-EXM125-FHIR3/Patient/numer-EXM125-FHIR3.json)
 
-* Patient Data: [cms125-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM125_FHIR3-7.2.000/cms125-STU3-both.json)
+* Expected Denominator Results: [measurereport-EXM125-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/denom-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-denom.json)
 
-* Expected Results: [cms125-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM125/cms125-STU3-numer.json), [cms125-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM125/cms125-STU3-denom.json)
+* Expected Numerator Results: [measurereport-EXM125-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/numer-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-numer.json
 
 ### 165
 
-* Library: [EXM165_FHIR3.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/library/EXM165_FHIR3.json)
+* Bundle: [EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM165_FHIR3-7.2.000/EXM165_FHIR3-7.2.000-bundle.json)
 
-* Valueset: [valuesets-bundle-exm165-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/valuesets/valuesets-bundle-exm165-FHIR.json)
+* Denominator Test Case: [denom-EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-7.2.000/denom-EXM165-FHIR3/Patient/denom-EXM165-FHIR3.json)
 
-* Measure: [measure-exm165-FHIR.json](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/fhir3/measure/measure-exm165-FHIR.json)
+* Numerator Test Case: [numer-EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-7.2.000/numer-EXM165-FHIR3/Patient/numer-EXM165-FHIR3.json)
 
-* Patient Data: [cms165-STU3-both.json](https://raw.githubusercontent.com/DBCG/connectathon/master/tests/FHIR-3.0.0/EXM165_FHIR3-8.5.000/cms165-stu3-both.json)
+* Expected Denominator Results: [measurereport-EXM165-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-7.2.000/denom-EXM165-FHIR3/measurereport-EXM165-FHIR3-7.2.000-denom.json)
 
-* Expected Results: [cms165-STU3-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM165/cms165-STU3-numer.json), [cms165-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/output/mrp/fhir3/EXM165/cms165-STU3-denom.json)
+* Expected Numerator Results: [measurereport-EXM165-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-7.2.000/numer-EXM165-FHIR3/measurereport-EXM165-FHIR3-7.2.000-numer.json
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
 124
 
 Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm124-FHIR3/$evaluate-measure?patient=5649e34d-df03-498f-9c82-4087bb5a2a46-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM124-FHIR3/$evaluate-measure?patient=denom-EXM124-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm124-FHIR3/$evaluate-measure?patient=98ce13ee-450b-43ca-9fbe-08b05999532b-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM124-FHIR3/$evaluate-measure?patient=numer-EXM124-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 
 125
 
 Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm125-FHIR3/$evaluate-measure?patient=cbb3375f-0962-4f31-8681-c7e6f29968dd-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM125-FHIR3/$evaluate-measure?patient=denom-EXM125-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm125-FHIR3/$evaluate-measure?patient=e57e9bae-ee0e-4374-9453-d185a74800ab-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM125-FHIR3/$evaluate-measure?patient=numer-EXM125-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 
 165
 
 Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm165-FHIR3/$evaluate-measure?patient=f4bd2b01-bf58-494b-85be-842e4961a3a5-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM165-FHIR3/$evaluate-measure?patient=denom-EXM165-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm165-FHIR3/$evaluate-measure?patient=bc4159a4-6ff2-4a5b-be3a-d9c4778642c2-1&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM165-FHIR3/$evaluate-measure?patient=numer-EXM165-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
