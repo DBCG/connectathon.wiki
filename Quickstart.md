@@ -64,7 +64,7 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[EXM130 Bundle](https://raw.githubusercontent.com/DBCG/connectathon/master/resources/https://github.com/DBCG/connectathon/wiki/Quickstart)
+[EXM130 Bundle](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM130_FHIR3-7.2.000/EXM130_FHIR3-7.2.000-bundle.json)
 
 Bundle Request:
 `POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
