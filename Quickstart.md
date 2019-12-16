@@ -119,7 +119,7 @@ Denominator Exclusion: false (count 0)
 
 The expected result is:
 
-[cms130-STU3-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-numer.json)
+[measurereport-EXM130-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-numer.json)
 
 Initial Population: true (count: 1)
 
