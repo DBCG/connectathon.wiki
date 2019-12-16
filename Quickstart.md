@@ -72,8 +72,8 @@ Bundle Request:
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
 The bundle linked above includes:
-* The [Measure]() resource for the definition of the EXM130 eCQM
-* The [Primary Library]() resource for the population criteria of the EXM130 eCQM
+* The [Measure](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/resources/measure/measure-EXM130_FHIR3-7.2.000.json) resource for the definition of the EXM130 eCQM
+* The [Primary Library](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/resources/library/library-EXM130_FHIR3-7.2.000.json) resource for the population criteria of the EXM130 eCQM
 * Dependent libraries referenced by the Primary Library necessary to evaluate the population criteria
 * ValueSet resources referenced by the primary library or any dependent libraries necessary to evaluate the population criteria
 * Test Cases in the form of MeasureReport and example patient data resources
