@@ -145,7 +145,7 @@ Denominator Exclusion: false (count 0)
 
 Follow the same steps above to load content for other measures and evaluate.  To evaluate for other measures, just replace the measure number with the measure you would like to run and the id of the test patient for the test case.
 
-    **Denominator and Numerator Test Cases are included in the Bundle, they are included for convenience**
+    *Denominator and Numerator Test Cases are included in the Bundle, they are included for convenience*
 
 The options are:
 
