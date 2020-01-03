@@ -145,6 +145,8 @@ Denominator Exclusion: false (count 0)
 
 Follow the same steps above to load content for other measures and evaluate.  To evaluate for other measures, just replace the measure number with the measure you would like to run and the id of the test patient for the test case.
 
+    ***Denominator and Numerator Test Cases are included in the Bundle, they are included for convenience***
+
 The options are:
 
 ### **FHIR DSTU3**
@@ -159,7 +161,7 @@ The options are:
 
 * Expected Denominator Results: [measurereport-EXM124-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/denom-EXM124-FHIR3/measurereport-EXM124-FHIR3-7.2.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM124-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/numer-EXM124-FHIR3/measurereport-EXM124-FHIR3-7.2.000-numer.json
+* Expected Numerator Results: [measurereport-EXM124-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/numer-EXM124-FHIR3/measurereport-EXM124-FHIR3-7.2.000-numer.json)
 
 ### 125
 
@@ -171,7 +173,7 @@ The options are:
 
 * Expected Denominator Results: [measurereport-EXM125-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/denom-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM125-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/numer-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-numer.json
+* Expected Numerator Results: [measurereport-EXM125-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/numer-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-numer.json)
 
 ### 165
 
@@ -183,7 +185,7 @@ The options are:
 
 * Expected Denominator Results: [measurereport-EXM165-FHIR3-8.5.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-8.5.000/denom-EXM165-FHIR3/measurereport-EXM165-FHIR3-8.5.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM165-FHIR3-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-8.5.000/numer-EXM165-FHIR3/measurereport-EXM165-FHIR3-8.5.000-numer.json
+* Expected Numerator Results: [measurereport-EXM165-FHIR3-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-8.5.000/numer-EXM165-FHIR3/measurereport-EXM165-FHIR3-8.5.000-numer.json)
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
@@ -226,7 +228,7 @@ Patient in test (included in measure numerator):
 
 * Expected Denominator Results: [measurereport-EXM124-FHIR4-8.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM124_FHIR4-8.2.000/denom-EXM124-FHIR4/measurereport-EXM124-FHIR4-8.2.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM124-FHIR4-8.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM124_FHIR4-8.2.000/numer-EXM124-FHIR4/measurereport-EXM124-FHIR4-8.2.000-numer.json
+* Expected Numerator Results: [measurereport-EXM124-FHIR4-8.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM124_FHIR4-8.2.000/numer-EXM124-FHIR4/measurereport-EXM124-FHIR4-8.2.000-numer.json)
 
 ### 125
 
@@ -238,7 +240,7 @@ Patient in test (included in measure numerator):
 
 * Expected Denominator Results: [measurereport-EXM125-FHIR4-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/denom-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM125-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/numer-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-numer.json
+* Expected Numerator Results: [measurereport-EXM125-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/numer-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-numer.json)
 
 ### 165
 
@@ -250,7 +252,7 @@ Patient in test (included in measure numerator):
 
 * Expected Denominator Results: [measurereport-EXM165-FHIR4-8.5.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-denom.json)
 
-* Expected Numerator Results: [measurereport-EXM165-FHIR4-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-numer.json
+* Expected Numerator Results: [measurereport-EXM165-FHIR4-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-numer.json)
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
