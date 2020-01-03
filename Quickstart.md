@@ -26,11 +26,19 @@ Pre-requisites:
 
 The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
+FHIR Stu3 Measures
 `mvn jetty:run -am --projects cqf-ruler-dstu3`
+
+FHIR R4 Measures
+`mvn jetty:run -am --projects cqf-ruler-r4`
 
 After running that command the CQF Ruler will be available at the default endpoint: 
 
+FHIR Stu3 Measures
 `http://localhost:8080/cqf-ruler-dstu3`
+
+FHIR R4 Measures
+`http://localhost:8080/cqf-ruler-r4`
 
 You can change the port with the jetty.http.port property:
 
@@ -48,7 +56,11 @@ Run the following command in docker:
 
 After running that command a CQF Ruler container will be available at the default endpoint:
 
+FHIR Stu3 Measures
 `http://localhost:8080/cqf-ruler-dstu3`
+
+FHIR R4 Measures
+`http://localhost:8080/cqf-ruler-r4`
 
 ## **Option 3: Bring your own FHIR server**
 
@@ -100,7 +112,7 @@ Use an HTTP client (such as Postman) to execute the updateCodeSystems operation 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
 * Patient "out" test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=denom-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000/$evaluate-measure?patient=denom-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
@@ -115,7 +127,7 @@ Denominator: true (count 1)
 Denominator Exclusion: false (count 0)
 
 * Patient "in" test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-exm130-FHIR3/$evaluate-measure?patient=numer-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000/$evaluate-measure?patient=numer-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
