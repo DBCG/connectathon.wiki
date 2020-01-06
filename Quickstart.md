@@ -154,7 +154,7 @@ The options are:
 
 ### 124
 
-* Bundle: [EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM124_FHIR3-7.2.000/EXM124_FHIR3-7.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM124_FHIR3-7.2.000/EXM124_FHIR3-7.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM124-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM124_FHIR3-7.2.000/denom-EXM124-FHIR3/Patient/denom-EXM124-FHIR3.json)
 
@@ -166,7 +166,7 @@ The options are:
 
 ### 125
 
-* Bundle: [EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM125_FHIR3-7.2.000/EXM125_FHIR3-7.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM125_FHIR3-7.2.000/EXM125_FHIR3-7.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM125-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/denom-EXM125-FHIR3/Patient/denom-EXM125-FHIR3.json)
 
@@ -178,7 +178,7 @@ The options are:
 
 ### 104
 
-* Bundle: [EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM104_FHIR3-8.1.000/EXM104_FHIR3-8.1.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM104_FHIR3-8.1.000/EXM104_FHIR3-8.1.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM104_FHIR3-8.1.000/denom-EXM104-FHIR3/Patient/denom-EXM104-FHIR3.json)
 
@@ -190,7 +190,7 @@ The options are:
 
 ### 105
 
-* Bundle: [EXM105-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM105_FHIR3-8.0.000/EXM105_FHIR3-8.0.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM105-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM105_FHIR3-8.0.000/EXM105_FHIR3-8.0.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM105-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM105_FHIR3-8.0.000/denom-EXM105-FHIR3/Patient/denom-EXM105-FHIR3.json)
 
@@ -202,7 +202,7 @@ The options are:
 
 ### 108
 
-* Bundle: [EXM108-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM108_FHIR3-7.4.000/EXM108_FHIR3-7.4.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM108-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM108_FHIR3-7.4.000/EXM108_FHIR3-7.4.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM108-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM108_FHIR3-7.4.000/denom-EXM108-FHIR3/Patient/denom-EXM108-FHIR3.json)
 
@@ -214,7 +214,7 @@ The options are:
 
 ### 165
 
-* Bundle: [EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM165_FHIR3-8.5.000/EXM165_FHIR3-8.5.000-bundle.jsonn)
+* Bundle (includes all individual bundles): [EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM165_FHIR3-8.5.000/EXM165_FHIR3-8.5.000-bundle.jsonn)
 
 * Denominator Test Case: [denom-EXM165-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-8.5.000/denom-EXM165-FHIR3/Patient/denom-EXM165-FHIR3.json)
 
@@ -227,7 +227,7 @@ The options are:
 
 ### 161
 
-* Bundle: [EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM161_FHIR3-8.0.0/EXM161_FHIR3-8.0.0-bundle.json)
+* Bundle (includes all individual bundles): [EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM161_FHIR3-8.0.0/EXM161_FHIR3-8.0.0-bundle.json)
 
 * Denominator Test Case: [denom-EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM161_FHIR3-8.0.0/denom-EXM161-FHIR3/Patient/denom-EXM161-FHIR3.json)
 
@@ -239,7 +239,7 @@ The options are:
 
 ### 349
 
-* Bundle: [EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM349_FHIR3-2.9.000/EXM349_FHIR3-2.9.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM349_FHIR3-2.9.000/EXM349_FHIR3-2.9.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM349_FHIR3-2.9.000/denom-EXM349-FHIR3/Patient/denom-EXM349-FHIR3.json)
 
@@ -330,7 +330,7 @@ Patient in test (included in measure numerator):
 
 ### 124
 
-* Bundle: [EXM124-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM124_FHIR4-8.2.000/EXM124_FHIR4-8.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM124-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM124_FHIR4-8.2.000/EXM124_FHIR4-8.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM124-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM124_FHIR4-8.2.000/denom-EXM124-FHIR4/Patient/denom-EXM124-FHIR4.json)
 
@@ -342,7 +342,7 @@ Patient in test (included in measure numerator):
 
 ### 125
 
-* Bundle: [EXM125-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM125_FHIR4-7.2.000/EXM125_FHIR4-7.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM125-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM125_FHIR4-7.2.000/EXM125_FHIR4-7.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM125-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/denom-EXM125-FHIR4/Patient/denom-EXM125-FHIR4.json)
 
@@ -354,7 +354,7 @@ Patient in test (included in measure numerator):
 
 ### 165
 
-* Bundle: [EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM165_FHIR4-8.5.000/EXM165_FHIR4-8.5.000-bundle.jsonn)
+* Bundle (includes all individual bundles): [EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM165_FHIR4-8.5.000/EXM165_FHIR4-8.5.000-bundle.jsonn)
 
 * Denominator Test Case: [denom-EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/Patient/denom-EXM165-FHIR4.json)
 
@@ -366,7 +366,7 @@ Patient in test (included in measure numerator):
 
 ### 104
 
-* Bundle: [EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM104_FHIR4-8.1.000/EXM104_FHIR4-8.1.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM104_FHIR4-8.1.000/EXM104_FHIR4-8.1.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/denom-EXM104-FHIR4/Patient/denom-EXM104-FHIR4.json)
 
@@ -378,7 +378,7 @@ Patient in test (included in measure numerator):
 
 ### 108
 
-* Bundle: [EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM108_FHIR4-8.2.000/EXM108_FHIR4-8.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM108_FHIR4-8.2.000/EXM108_FHIR4-8.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM108_FHIR4-8.2.000/denom-EXM108-FHIR4/Patient/denom-EXM108-FHIR4.json)
 
@@ -390,7 +390,7 @@ Patient in test (included in measure numerator):
 
 ### 130
 
-* Bundle: [EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM130_FHIR4-7.2.000/EXM130_FHIR4-7.2.000-bundle.json)
+* Bundle (includes all individual bundles): [EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM130_FHIR4-7.2.000/EXM130_FHIR4-7.2.000-bundle.json)
 
 * Denominator Test Case: [denom-EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/denom-EXM130-FHIR4/Patient/denom-EXM130-FHIR4.json)
 
