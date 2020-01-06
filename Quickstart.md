@@ -12,6 +12,12 @@ This Quickstart can be used to:
 
 You can access a premade Postman collection by clicking here:
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c5265362b0355cef7a15)
+NOTE: As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the Connectathon repository, please check with the track lead for the current status of the repository.
+Returning expected results in Postman:
+* R4
+    * EXM104
+    * EXM124
+    * EXM125
 
 # Start a FHIR Server
 
