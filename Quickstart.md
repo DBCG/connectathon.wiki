@@ -176,18 +176,6 @@ The options are:
 
 * Expected Numerator Results: [measurereport-EXM125-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM125_FHIR3-7.2.000/numer-EXM125-FHIR3/measurereport-EXM125-FHIR3-7.2.000-numer.json)
 
-### 130
-
-* Bundle: [EXM130-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM130_FHIR3-7.2.000/EXM130_FHIR3-7.2.000-bundle.json)
-
-* Denominator Test Case: [denom-EXM130-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/denom-EXM130-FHIR3/Patient/denom-EXM130-FHIR3.json)
-
-* Numerator Test Case: [numer-EXM130-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/Patient/numer-EXM130-FHIR3.json)
-
-* Expected Denominator Results: [measurereport-EXM130-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/denom-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-denom.json)
-
-* Expected Numerator Results: [measurereport-EXM130-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-numer.json)
-
 ### 104
 
 * Bundle: [EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM104_FHIR3-8.1.000/EXM104_FHIR3-8.1.000-bundle.json)
