@@ -10,6 +10,9 @@ This Quickstart can be used to:
 
 **Note:** Requests can be submitted via any tool or client that allows you to interact with an HTTP API. One popular client is Postman, available at https://www.getpostman.com/. 
 
+You can access a premade Postman collection by clicking here:
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c5265362b0355cef7a15)
+
 # Start a FHIR Server
 
 ## **Option 1: Clone and run cqf-ruler locally**
