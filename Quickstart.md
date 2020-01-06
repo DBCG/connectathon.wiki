@@ -10,27 +10,6 @@ This Quickstart can be used to:
 
 **Note:** Requests can be submitted via any tool or client that allows you to interact with an HTTP API. One popular client is Postman, available at https://www.getpostman.com/. 
 
-You can access a premade Postman collection by clicking here:
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c5265362b0355cef7a15)
-
-**Note:** As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
-
-Returning expected results from Postman collection:
-* DSTU3
-    * EXM104
-    * EXM105
-    * EXM108
-    * EXM124
-    * EXM125
-    * EXM130
-    * EXM161
-    * EXM165
-    * EXM349
-* R4
-    * EXM104
-    * EXM124
-    * EXM125
-
 # Start a FHIR Server
 
 ## **Option 1: Clone and run cqf-ruler locally**
@@ -92,6 +71,27 @@ FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir
 These steps can be performed for any Measure. We'll be using the exm130 measure as an example.  Don't forget to set the Body Content-Type to "JSON (application/json)" when doing a PUT or a POST.  You'll get an error like the following if you have the wrong Content-Type:
 
 `Incorrect Content-Type header value of "text/plain" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation.`
+
+Alternatively, You can access a premade Postman collection by clicking here:
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c5265362b0355cef7a15)
+
+**Note:** As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
+
+Returning expected results from Postman collection:
+* DSTU3
+    * EXM104
+    * EXM105
+    * EXM108
+    * EXM124
+    * EXM125
+    * EXM130
+    * EXM161
+    * EXM165
+    * EXM349
+* R4
+    * EXM104
+    * EXM124
+    * EXM125
 
 ## **How to load Content for CMS130**
 
