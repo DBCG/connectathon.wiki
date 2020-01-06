@@ -188,6 +188,42 @@ The options are:
 
 * Expected Numerator Results: [measurereport-EXM165-FHIR3-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM165_FHIR3-8.5.000/numer-EXM165-FHIR3/measurereport-EXM165-FHIR3-8.5.000-numer.json)
 
+### 104
+
+* Bundle: [EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM104_FHIR3-8.1.000/EXM104_FHIR3-8.1.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM104_FHIR3-8.1.000/denom-EXM104-FHIR3/Patient/denom-EXM104-FHIR3.json)
+
+* Numerator Test Case: [numer-EXM104-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM104_FHIR3-8.1.000/numer-EXM104-FHIR3/Patient/numer-EXM104-FHIR3.json)
+
+* Expected Denominator Results: [measurereport-EXM104-FHIR3-8.1.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM104_FHIR3-8.1.000/denom-EXM104-FHIR3/measurereport-EXM104-FHIR3-8.1.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM104-FHIR3-8.1.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM104_FHIR3-8.1.000/numer-EXM104-FHIR3/measurereport-EXM104-FHIR3-8.1.000-numer.json)
+
+### 161
+
+* Bundle: [EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM161_FHIR3-8.0.0/EXM161_FHIR3-8.0.0-bundle.json)
+
+* Denominator Test Case: [denom-EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM161_FHIR3-8.0.0/denom-EXM161-FHIR3/Patient/denom-EXM161-FHIR3.json)
+
+* Numerator Test Case: [numer-EXM161-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM161_FHIR3-8.0.0/numer-EXM161-FHIR3/Patient/numer-EXM161-FHIR3.json)
+
+* Expected Denominator Results: [measurereport-EXM161-FHIR3-8.0.0-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM161_FHIR3-8.0.0/denom-EXM161-FHIR3/measurereport-EXM161-FHIR3-8.0.0-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM161-FHIR3-8.0.0-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM161_FHIR3-8.0.0/numer-EXM161-FHIR3/measurereport-EXM161-FHIR3-8.0.0-numer.json)
+
+### 349
+
+* Bundle: [EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM349_FHIR3-2.9.000/EXM349_FHIR3-2.9.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM349_FHIR3-2.9.000/denom-EXM349-FHIR3/Patient/denom-EXM349-FHIR3.json)
+
+* Numerator Test Case: [numer-EXM349-FHIR3](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM349_FHIR3-2.9.000/numer-EXM349-FHIR3/Patient/numer-EXM349-FHIR3.json)
+
+* Expected Denominator Results: [measurereport-EXM349-FHIR3-2.9.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM349_FHIR3-2.9.000/denom-EXM349-FHIR3/measurereport-EXM349-FHIR3-2.9.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM349-FHIR3-2.9.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM349_FHIR3-2.9.000/numer-EXM349-FHIR3/measurereport-EXM349-FHIR3-2.9.000-numer.json)
+
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
 124
@@ -215,6 +251,30 @@ Patient out test (not included in measure numerator):
 
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM165-FHIR3-8.5.000/$evaluate-measure?patient=numer-EXM165-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+104
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM104-FHIR3-8.1.000/$evaluate-measure?patient=denom-EXM104-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM104-FHIR3-8.1.000/$evaluate-measure?patient=numer-EXM104-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+161
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM161-FHIR3-8.0.0/$evaluate-measure?patient=denom-EXM161-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM161-FHIR3-8.0.0/$evaluate-measure?patient=numer-EXM161-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+349
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM349-FHIR3-2.9.000/$evaluate-measure?patient=denom-EXM349-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM349-FHIR3-2.9.000/$evaluate-measure?patient=numer-EXM349-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 
 ### **FHIR R4**
@@ -254,6 +314,42 @@ Patient in test (included in measure numerator):
 * Expected Denominator Results: [measurereport-EXM165-FHIR4-8.5.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-denom.json)
 
 * Expected Numerator Results: [measurereport-EXM165-FHIR4-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-numer.json)
+
+### 104
+
+* Bundle: [EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM104_FHIR4-8.1.000/EXM104_FHIR4-8.1.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/denom-EXM104-FHIR4/Patient/denom-EXM104-FHIR4.json)
+
+* Numerator Test Case: [numer-EXM104-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/numer-EXM104-FHIR4/Patient/numer-EXM104-FHIR4.json)
+
+* Expected Denominator Results: [measurereport-EXM104-FHIR4-8.1.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/denom-EXM104-FHIR4/measurereport-EXM104-FHIR4-8.1.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM104-FHIR4-8.1.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/numer-EXM104-FHIR4/measurereport-EXM104-FHIR4-8.1.000-numer.json)
+
+### 108
+
+* Bundle: [EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM108_FHIR4-8.2.000/EXM108_FHIR4-8.2.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM108_FHIR4-8.2.000/denom-EXM108-FHIR4/Patient/denom-EXM108-FHIR4.json)
+
+* Numerator Test Case: [numer-EXM108-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM108_FHIR4-8.2.000/numer-EXM108-FHIR4/Patient/numer-EXM108-FHIR4.json)
+
+* Expected Denominator Results: [measurereport-EXM108-FHIR4-8.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM108_FHIR4-8.2.000/denom-EXM108-FHIR4/measurereport-EXM108-FHIR4-8.2.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM108-FHIR4-8.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM108_FHIR4-8.2.000/numer-EXM108-FHIR4/measurereport-EXM108-FHIR4-8.2.000-numer.json)
+
+### 130
+
+* Bundle: [EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM130_FHIR4-7.2.000/EXM130_FHIR4-7.2.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/denom-EXM130-FHIR4/Patient/denom-EXM130-FHIR4.json)
+
+* Numerator Test Case: [numer-EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/numer-EXM130-FHIR4/Patient/numer-EXM130-FHIR4.json)
+
+* Expected Denominator Results: [measurereport-EXM130-FHIR4-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/denom-EXM130-FHIR4/measurereport-EXM130-FHIR4-7.2.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM130-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/numer-EXM130-FHIR4/measurereport-EXM130-FHIR4-7.2.000-numer.json)
 
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
 
