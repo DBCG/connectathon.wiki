@@ -16,6 +16,16 @@ You can access a premade Postman collection by clicking here:
 **Note:** As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
 
 Returning expected results from Postman collection:
+* DSTU3
+    * EXM104
+    * EXM105
+    * EXM108
+    * EXM124
+    * EXM125
+    * EXM130
+    * EXM161
+    * EXM165
+    * EXM349
 * R4
     * EXM104
     * EXM124
