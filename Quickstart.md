@@ -13,7 +13,7 @@ This Quickstart can be used to:
 You can access a premade Postman collection by clicking here:
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c5265362b0355cef7a15)
 
-NOTE: As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
+**Note:** As of the time of the posting of the Postman collection the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
 
 Returning expected results from Postman collection:
 * R4
