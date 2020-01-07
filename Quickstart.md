@@ -54,6 +54,8 @@ Run the following command in docker:
 
 `docker run -p 8080:8080 contentgroup/cqf-ruler:develop`
 
+**Note:** The develop branch is currently being used, pending a merge into master.  Once that is done the reference will be switched to the master container.  Please check back for updates.
+
 After running that command a CQF Ruler container will be available at the default endpoint:
 
 FHIR Stu3 Measures
