@@ -550,7 +550,7 @@ Patient in test (included in measure numerator):
 
 2. Navigate to the desired FHIR version.
 
-3. Edit content in the `cql` directory.
+3. Edit content in the `cql` directory (or any of the other content, except Library resources.  Those are maintained by the tooling).
 
 4. Once your edits are complete:
     * Navigate to the root of the desired FHIR version.
