@@ -93,7 +93,7 @@ Returning expected results from Postman collection:
     * EXM124
     * EXM125
 
-## **How to load Content for CMS130**
+## **How to load Content for CMS130 DSTU3**
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
@@ -120,7 +120,7 @@ GET: http://localhost:8080/cqf-ruler-dstu3/fhir/ValueSet
 GET: http://localhost:8080/cqf-ruler-dstu3/fhir/MeasureReport
 ```
 
-## **Ensuring Terminology Content is consistent for CMS130**
+## **Ensuring Terminology Content is consistent for CMS130 DSTU3**
 
 The CQF Ruler uses the build-in terminology server in the HAPI FHIR reference implementation to support terminology evaluation used by the measure reporting. To ensure this terminology server has the information it needs for code systems referenced by the value sets used, the CQF Ruler has an updateCodeSystems operation.
 
@@ -169,7 +169,7 @@ Follow the same steps above to load content for other measures and evaluate.  To
     ***Denominator and Numerator Test Cases are included in the Bundle,
      they are listed below for convenience***
 
-The options are:
+The options are (130 included in the list for convenience):
 
 ### **FHIR DSTU3**
 
