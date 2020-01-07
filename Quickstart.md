@@ -22,9 +22,11 @@ Pre-requisites:
 * Maven Jetty plugin installed 
     * https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html
 * Clone CQF Ruler 
-    * https://github.com/DBCG/cqf-ruler
+    * https://github.com/DBCG/cqf-ruler/tree/develop
 
-The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
+Note: The develop branch is currently being used for the CQF Ruler, pending a merge into master. Once that is done the reference will be switched to the master branch. Please monitor this link for updates.
+
+The [CQF Ruler](https://github.com/DBCG/cqf-ruler/tree/develop) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
 FHIR Stu3 Measures
 `mvn jetty:run -am --projects cqf-ruler-dstu3`
@@ -54,7 +56,7 @@ Run the following command in docker:
 
 `docker run -p 8080:8080 contentgroup/cqf-ruler:develop`
 
-**Note:** The develop branch is currently being used, pending a merge into master.  Once that is done the reference will be switched to the master container.  Please check back for updates.
+**Note:** The container for the develop branch of the CQF Ruler is currently being used, pending a merge into master.  Once that is done the reference will be switched to the master container.  Please monitor this page for updates.
 
 After running that command a CQF Ruler container will be available at the default endpoint:
 
