@@ -169,7 +169,7 @@ Follow the same steps above to load content for other measures and evaluate.  To
     ***Denominator and Numerator Test Cases are included in the Bundle,
      they are listed below for convenience***
 
-The options are (130 included for convenience):
+## **The full list of options are:**
 
 ### **FHIR DSTU3**
 
