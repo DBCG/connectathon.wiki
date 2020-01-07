@@ -52,7 +52,7 @@ Pre-requisites:
 
 Run the following command in docker:
 
-`docker run -p 8080:8080 contentgroup/cqf-ruler`
+`docker run -p 8080:8080 contentgroup/cqf-ruler:develop`
 
 After running that command a CQF Ruler container will be available at the default endpoint:
 
