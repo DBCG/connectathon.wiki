@@ -271,7 +271,7 @@ The options are:
 
 ***
 
-### The following are currently under construction. Check the CQL file for details.  Results may vary.
+The following are currently under construction. Check the CQL file for details.  Results may vary.
 
 ### 117
 
@@ -298,7 +298,7 @@ The options are:
 * Expected Numerator Results: [measurereport-EXM506-FHIR3-2.0.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM506_FHIR3-2.0.000/numer-EXM506-FHIR3/measurereport-EXM506-FHIR3-2.0.000-numer.json)
 
 ***
-### In addition to replacing the measure number, you also need to specify different patients when running the tests:
+**In addition to replacing the measure number, you also need to specify different patients when running the tests:**
 
 104
 
@@ -413,7 +413,7 @@ Patient in test (included in measure numerator):
 
 ***
 
-### The following are currently under construction. Check the CQL file for details.  Results may vary.
+The following are currently under construction. Check the CQL file for details.  Results may vary.
 
 ### 105
 
@@ -465,7 +465,7 @@ Patient in test (included in measure numerator):
 
 
 ***
-### In addition to replacing the measure number, you also need to specify different patients when running the tests:
+**In addition to replacing the measure number, you also need to specify different patients when running the tests:**
 
 104
 
