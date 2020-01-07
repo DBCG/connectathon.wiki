@@ -12,6 +12,8 @@ Alternatively, you can use the sandbox FHIR Servers provided for the Connectatho
 2. Load and Run content on FHIR Server
     * CMS130 is used as an example in this Quickstart
 
+3. Develop content locally
+
 **Note:** Requests can be submitted via any tool or client that allows you to interact with an HTTP API. One popular client is Postman, available at https://www.getpostman.com/. 
 
 # Start a FHIR Server
@@ -542,3 +544,21 @@ Patient out test (not included in measure numerator):
 
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM165-FHIR4-8.5.000/$evaluate-measure?patient=numer-EXM165-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+# Develop Content Locally
+1. First, you need to clone the Connectathon repository: `https://github.com/DBCG/connectathon`.
+
+2. Navigate to the desired FHIR version.
+
+3. Edit content in the `cql` directory.
+
+4. Once your edits are complete:
+    1. Navigate to the root of the desired FHIR version.
+    2. If you haven't already, run `_updateRefresh` to get the refresh tooling.
+    3. Run `_refresh` to update the local content with your changes
+    4. The results will be posted to the configured FHIR Server (the Connectathon sandbox, by default).
+        * Alternatively, you can navigate to the `bundles` directory and manually employ the associated files.
+
+
+
+
