@@ -6,7 +6,8 @@ This Quickstart can be used to:
     * Start a cqf-ruler docker container
     * Bring your own FHIR server
 ***
-Alternatively, you can use the sandbox FHIR Servers provided for the Connectathon at http://cqm-sandbox.alphora.com/cqf-ruler-dstu3/fhir/ and http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/.  The Postman collection provided defaults to these sandbox instances.  The _refresh scripts for the Connectathon repository also default to these sandbox instances.  Don't forget to update them if you are editing the content of your local clone and running a local FHIR Server.
+Alternatively, you can use the sandbox FHIR Servers provided for the Connectathon at http://cqm-sandbox.alphora.com/cqf-ruler-dstu3/fhir/ and http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/.  The Postman collection provided defaults to these sandbox instances.  The _refresh scripts for the Connectathon repository also default to these sandbox instances.  **Don't forget to update them if you are editing content locally and running a local FHIR Server.**
+***
 
 2. Load and Run content on FHIR Server
     * CMS130 is used as an example in this Quickstart
