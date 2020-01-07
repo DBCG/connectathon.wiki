@@ -382,19 +382,7 @@ Patient in test (included in measure numerator):
 
 * Expected Numerator Results: [measurereport-EXM125-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/numer-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-numer.json)
 
-### 165
-
-* Bundle (includes all individual bundles): [EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM165_FHIR4-8.5.000/EXM165_FHIR4-8.5.000-bundle.jsonn)
-
-* Denominator Test Case: [denom-EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/Patient/denom-EXM165-FHIR4.json)
-
-* Numerator Test Case: [numer-EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/Patient/numer-EXM165-FHIR4.json)
-
-* Expected Denominator Results: [measurereport-EXM165-FHIR4-8.5.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-denom.json)
-
-* Expected Numerator Results: [measurereport-EXM165-FHIR4-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-numer.json)
-
-
+***The following are work-in-progress.  Results may vary.***
 
 ### 108
 
@@ -420,33 +408,19 @@ Patient in test (included in measure numerator):
 
 * Expected Numerator Results: [measurereport-EXM130-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/numer-EXM130-FHIR4/measurereport-EXM130-FHIR4-7.2.000-numer.json)
 
+### 165
+
+* Bundle (includes all individual bundles): [EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM165_FHIR4-8.5.000/EXM165_FHIR4-8.5.000-bundle.jsonn)
+
+* Denominator Test Case: [denom-EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/Patient/denom-EXM165-FHIR4.json)
+
+* Numerator Test Case: [numer-EXM165-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/Patient/numer-EXM165-FHIR4.json)
+
+* Expected Denominator Results: [measurereport-EXM165-FHIR4-8.5.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/denom-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM165-FHIR4-8.5.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM165_FHIR4-8.5.000/numer-EXM165-FHIR4/measurereport-EXM165-FHIR4-8.5.000-numer.json)
+
 In addition to replacing the measure number, you also need to specify different patients when running the tests:
-
-124
-
-Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM124-FHIR4-8.2.000/$evaluate-measure?patient=denom-EXM124-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
-
-Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM124-FHIR4-8.2.000/$evaluate-measure?patient=numer-EXM124-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
-
-
-125
-
-Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM125-FHIR4-7.2.000/$evaluate-measure?patient=denom-EXM125-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
-
-Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM125-FHIR4-7.2.000/$evaluate-measure?patient=numer-EXM125-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
-
-
-165
-
-Patient out test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM165-FHIR4-8.5.000/$evaluate-measure?patient=denom-EXM165-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
-
-Patient in test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM165-FHIR4-8.5.000/$evaluate-measure?patient=numer-EXM165-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 104
 
@@ -464,6 +438,22 @@ Patient out test (not included in measure numerator):
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM108-FHIR4-8.2.000/$evaluate-measure?patient=numer-EXM108-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
 
+124
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM124-FHIR4-8.2.000/$evaluate-measure?patient=denom-EXM124-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM124-FHIR4-8.2.000/$evaluate-measure?patient=numer-EXM124-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+125
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM125-FHIR4-7.2.000/$evaluate-measure?patient=denom-EXM125-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM125-FHIR4-7.2.000/$evaluate-measure?patient=numer-EXM125-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
 130
 
 Patient out test (not included in measure numerator):
@@ -471,3 +461,11 @@ Patient out test (not included in measure numerator):
 
 Patient in test (included in measure numerator):
 `GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM130-FHIR4-7.2.000/$evaluate-measure?patient=numer-EXM130-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+165
+
+Patient out test (not included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM165-FHIR4-8.5.000/$evaluate-measure?patient=denom-EXM165-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
+
+Patient in test (included in measure numerator):
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM165-FHIR4-8.5.000/$evaluate-measure?patient=numer-EXM165-FHIR4&periodStart=2019-01-01&periodEnd=2019-12-31`
