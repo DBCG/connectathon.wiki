@@ -382,7 +382,7 @@ Patient in test (included in measure numerator):
 
 * Expected Numerator Results: [measurereport-EXM125-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/numer-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-numer.json)
 
-***The following are work-in-progress.  Results may vary.***
+    ***The following are currently under construction for various reasons.  Check the CQL file for details.  Results may vary.***
 
 ### 108
 
