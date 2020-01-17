@@ -60,7 +60,10 @@ Pre-requisites:
 
 Run the following command in docker:
 
-`docker run -p 8080:8080 contentgroup/cqf-ruler:develop`
+```bash
+docker pull contentgroup/cqf-ruler:develop
+docker run -p 8080:8080 contentgroup/cqf-ruler:develop
+```
 
 **Note:** The container for the develop branch of the CQF Ruler is currently being used, pending a merge into master.  Once that is done the reference above will be switched to the master container.  Please monitor this page for updates.
 
