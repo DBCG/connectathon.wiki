@@ -99,6 +99,7 @@ Returning expected results from Postman collection:
     * EXM349
 * R4
     * EXM104
+    * EXM105
     * EXM124
     * EXM125
 
@@ -408,6 +409,18 @@ Patient in test (included in measure numerator):
 
 * Expected Numerator Results: [measurereport-EXM104-FHIR4-8.1.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM104_FHIR4-8.1.000/numer-EXM104-FHIR4/measurereport-EXM104-FHIR4-8.1.000-numer.json)
 
+### 105
+
+* Bundle (includes all individual bundles): [EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM105_FHIR4-8.1.000/EXM105_FHIR4-8.1.000-bundle.json)
+
+* Denominator Test Case: [denom-EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/denom-EXM105-FHIR4/Patient/denom-EXM105-FHIR4.json)
+
+* Numerator Test Case: [numer-EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/numer-EXM105-FHIR4/Patient/numer-EXM105-FHIR4.json)
+
+* Expected Denominator Results: [measurereport-EXM105-FHIR4-8.1.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/denom-EXM105-FHIR4/measurereport-EXM105-FHIR4-8.1.000-denom.json)
+
+* Expected Numerator Results: [measurereport-EXM105-FHIR4-8.1.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/numer-EXM105-FHIR4/measurereport-EXM105-FHIR4-8.1.000-numer.json)
+
 ### 124
 
 * Bundle (includes all individual bundles): [EXM124-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM124_FHIR4-8.2.000/EXM124_FHIR4-8.2.000-bundle.json)
@@ -435,18 +448,6 @@ Patient in test (included in measure numerator):
 ***
 
 **The following are currently under construction. The CQL file may contain details.  Results may vary.**
-
-### 105
-
-* Bundle (includes all individual bundles): [EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM105_FHIR4-8.1.000/EXM105_FHIR4-8.1.000-bundle.json)
-
-* Denominator Test Case: [denom-EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/denom-EXM105-FHIR4/Patient/denom-EXM105-FHIR4.json)
-
-* Numerator Test Case: [numer-EXM105-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/numer-EXM105-FHIR4/Patient/numer-EXM105-FHIR4.json)
-
-* Expected Denominator Results: [measurereport-EXM105-FHIR4-8.1.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/denom-EXM105-FHIR4/measurereport-EXM105-FHIR4-8.1.000-denom.json)
-
-* Expected Numerator Results: [measurereport-EXM105-FHIR4-8.1.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM105_FHIR4-8.1.000/numer-EXM105-FHIR4/measurereport-EXM105-FHIR4-8.1.000-numer.json)
 
 ### 108
 
