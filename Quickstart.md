@@ -549,11 +549,11 @@ Patient in test (included in measure numerator):
 
 2. Navigate to the desired FHIR version.
 
-3. Edit content in the `cql` directory (or any of the other content, except Library resources.  Those are maintained by the tooling).
+3. Edit content in the `cql` directory (or any of the other content, except Library resources.  Those, are maintained by the tooling).
 
 4. Once your edits are complete:
     * Navigate to the root of the desired FHIR version.
-    * If you haven't already, run `_updateRefresh` to get the refresh tooling.
+    * If you haven't already, run `_updateRefreshIG` to get the refresh tooling.
     * Run `_refresh` to update the local content with your changes
     * The results will be posted to the configured FHIR Server (the Connectathon sandbox, by default).
         * Alternatively, you can navigate to the `bundles` directory and manually employ the associated files.
