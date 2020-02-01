@@ -292,7 +292,7 @@ Follow the same steps above to load content for other measures and evaluate.  To
 
 ***
 
-The following are currently under construction. The CQL file may contain details.  Results may vary.
+**The following are currently under construction. The CQL file may contain details.  Results may vary.**
 
 ### 117
 
@@ -434,7 +434,7 @@ Patient in test (included in measure numerator):
 
 ***
 
-The following are currently under construction. The CQL file may contain details.  Results may vary.
+**The following are currently under construction. The CQL file may contain details.  Results may vary.**
 
 ### 105
 
