@@ -103,6 +103,7 @@ Returning expected results from Postman collection:
     * EXM108
     * EXM124
     * EXM125
+    * EXM130
 
 ## **How to load Content for CMS130 DSTU3**
 
@@ -458,10 +459,6 @@ Patient in test (included in measure numerator):
 
 * Expected Numerator Results: [measurereport-EXM125-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM125_FHIR4-7.2.000/numer-EXM125-FHIR4/measurereport-EXM125-FHIR4-7.2.000-numer.json)
 
-***
-
-**The following are currently under construction. The CQL file may contain details.  Results may vary.**
-
 ### 130
 
 * Bundle (includes all individual bundles): [EXM130-FHIR4](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/bundles/EXM130_FHIR4-7.2.000/EXM130_FHIR4-7.2.000-bundle.json)
@@ -473,6 +470,10 @@ Patient in test (included in measure numerator):
 * Expected Denominator Results: [measurereport-EXM130-FHIR4-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/denom-EXM130-FHIR4/measurereport-EXM130-FHIR4-7.2.000-denom.json)
 
 * Expected Numerator Results: [measurereport-EXM130-FHIR4-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir4/tests/EXM130_FHIR4-7.2.000/numer-EXM130-FHIR4/measurereport-EXM130-FHIR4-7.2.000-numer.json)
+
+***
+
+**The following are currently under construction. The CQL file may contain details.  Results may vary.**
 
 ### 165
 
