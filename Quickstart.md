@@ -6,7 +6,7 @@ This Quickstart can be used to:
     * Start a cqf-ruler docker container
     * Bring your own FHIR server
 ***
-Alternatively, you can use the sandbox FHIR Servers provided for the Connectathon at http://cqm-sandbox.alphora.com/cqf-ruler-dstu3/fhir/ and http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/.  The Postman collection provided defaults to these sandbox instances.  The _refresh scripts for the Connectathon repository also default to these sandbox instances.  **Don't forget to update them if you are editing content locally and running a local FHIR Server.**
+Alternatively, you can use the sandbox FHIR Server provided for the Connectathon at http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/.  Note: the sandbox only supports FHIR401.  You will need to host your own copy for work with FHIR3 or FHIR4.  The Postman collection provided defaults to these instances.  The _refresh scripts for the Connectathon repository also default to these instances.  **Don't forget to update them if you are editing content locally and running a local FHIR Server.**
 ***
 
 2. Load and Run content on FHIR Server
@@ -35,7 +35,7 @@ The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded 
 FHIR Stu3 Measures
 `mvn jetty:run -am --projects cqf-ruler-dstu3`
 
-FHIR R4 Measures
+FHIR R4/R4.0.1 Measures
 `mvn jetty:run -am --projects cqf-ruler-r4`
 
 After running that command the CQF Ruler will be available at the default endpoint: 
@@ -43,7 +43,7 @@ After running that command the CQF Ruler will be available at the default endpoi
 FHIR Stu3 Measures
 `http://localhost:8080/cqf-ruler-dstu3`
 
-FHIR R4 Measures
+FHIR R4/R4.0.1 Measures
 `http://localhost:8080/cqf-ruler-r4`
 
 You can change the port with the jetty.http.port property:
@@ -56,11 +56,18 @@ Pre-requisites:
 * Docker installed 
     * https://hub.docker.com/
 
-Run the following command in docker:
+Select a Docker Container that is appropriate for the version of FHIR you are working with:
 
-```bash
+DSTU3/R4
+```
 docker pull contentgroup/cqf-ruler
 docker run -p 8080:8080 contentgroup/cqf-ruler
+```
+
+R4.0.1
+```
+docker pull contentgroup/cqf-ruler:develop
+docker run -p 8080:8080 contentgroup/cqf-ruler:develop
 ```
 
 After running that command a CQF Ruler container will be available at the default endpoint:
@@ -68,7 +75,7 @@ After running that command a CQF Ruler container will be available at the defaul
 FHIR Stu3 Measures
 `http://localhost:8080/cqf-ruler-dstu3`
 
-FHIR R4 Measures
+FHIR R4/R4.0.1 Measures
 `http://localhost:8080/cqf-ruler-r4`
 
 ## **Option 3: Bring your own FHIR server**
@@ -97,13 +104,12 @@ Returning expected results from Postman collection:
     * EXM161
     * EXM165
     * EXM349
-* R4
-    * EXM104
-    * EXM105
+* R401
     * EXM108
     * EXM124
     * EXM125
     * EXM130
+    * EXM506
 
 ## **How to load Content for CMS130 DSTU3**
 
