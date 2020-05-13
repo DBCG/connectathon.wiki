@@ -132,7 +132,7 @@ Returning expected results from Postman collection:
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[EXM130 Bundle](https://github.com/DBCG/connectathon/blob/master/H/bundles/EXM130-8.0.000/EXM130-8.0.000-bundle.json)
+[EXM130 Bundle](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-8.0.000/EXM130-8.0.000-bundle.json)
 
 Bundle Request:
 `POST: http://localhost:8080/cqf-ruler-r4/fhir`
