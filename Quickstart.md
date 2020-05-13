@@ -218,6 +218,6 @@ The [ReadMe](https://github.com/DBCG/connectathon/blob/master/README.md) page in
     * Navigate to the root of the desired FHIR version.
     * If you haven't already, run `_updateRefreshIG` to get the refresh tooling.
     * Run `_refresh` to update the local content with your changes
-    * The results will be posted to the configured FHIR Server (the Connectathon sandbox, by default).
+    * The results will be posted to the configured FHIR Server (the Connectathon sandbox or localhost, by default, depending on the FHIR version).
         * Alternatively, you can navigate to the `bundles` directory and manually employ the associated files.
 
