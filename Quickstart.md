@@ -28,7 +28,8 @@ Pre-requisites:
 * Maven Jetty plugin installed 
     * https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html
 * Clone CQF Ruler 
-    * https://github.com/DBCG/cqf-ruler
+    * FHIR401: https://github.com/DBCG/cqf-ruler develop branch
+    * FHIR3/FHIR4: https://github.com/DBCG/cqf-ruler master branch
 
 The [CQF Ruler](https://github.com/DBCG/cqf-ruler) is packaged with an embedded Jetty server, which can be easily started using the  [ Maven Jetty plugin](https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html). The simplest example of spinning up the Jetty server can be done with the following command:
 
