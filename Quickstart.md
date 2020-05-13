@@ -109,6 +109,7 @@ Returning expected results from Postman collection:
     * EXM125
     * EXM130
     * EXM506
+    * EXM529
 
 * R4
     * EXM104
