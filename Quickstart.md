@@ -132,15 +132,15 @@ Returning expected results from Postman collection:
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[EXM130 Bundle](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/bundles/EXM130_FHIR3-7.2.000/EXM130_FHIR3-7.2.000-bundle.json)
+[EXM130 Bundle](https://github.com/DBCG/connectathon/blob/master/fhir3/bundles/EXM130_FHIR3-7.2.000/EXM130_FHIR3-7.2.000-bundle.json))
 
 Bundle Request:
-`POST: http://localhost:8080/cqf-ruler-dstu3/fhir`
+`POST: http://localhost:8080/cqf-ruler-r4/fhir`
 
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
 The bundle linked above includes:
-* The [Measure](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/resources/measure/measure-EXM130_FHIR3-7.2.000.json) resource for the definition of the EXM130 eCQM
+* The [Measure](https://github.com/DBCG/connectathon/blob/master/fhir3/bundles/EXM130_FHIR3-7.2.000/EXM130_FHIR3-7.2.000-files/measure-EXM130_FHIR3-7.2.000.json) resource for the definition of the EXM130 eCQM
 * The [Primary Library](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/resources/library/library-EXM130_FHIR3-7.2.000.json) resource for the population criteria of the EXM130 eCQM
 * Dependent libraries referenced by the Primary Library necessary to evaluate the population criteria
 * ValueSet resources referenced by the primary library or any dependent libraries necessary to evaluate the population criteria
@@ -149,30 +149,30 @@ The bundle linked above includes:
 To view the loaded resources, use an HTTP client to issue the following requests:
 
 ```
-GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000
-GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Library/library-EXM130-FHIR3-7.2.000
-GET: http://localhost:8080/cqf-ruler-dstu3/fhir/ValueSet
-GET: http://localhost:8080/cqf-ruler-dstu3/fhir/MeasureReport
+GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM130-8.0.000
+GET: http://localhost:8080/cqf-ruler-r4/fhir/Library/library-EXM130-8.0.000
+GET: http://localhost:8080/cqf-ruler-r4/fhir/ValueSet
+GET: http://localhost:8080/cqf-ruler-r4/fhir/MeasureReport
 ```
 
-## **Ensuring Terminology Content is consistent for CMS130 DSTU3**
+## **Ensuring Terminology Content is consistent for CMS130 R4**
 
 The CQF Ruler uses the build-in terminology server in the HAPI FHIR reference implementation to support terminology evaluation used by the measure reporting. To ensure this terminology server has the information it needs for code systems referenced by the value sets used, the CQF Ruler has an updateCodeSystems operation.
 
 Use an HTTP client (such as Postman) to execute the updateCodeSystems operation to update the Code Systems in your local cqf-ruler instance:
 
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/$updateCodeSystems`
+`GET: http://localhost:8080/cqf-ruler-r4/fhir/$updateCodeSystems`
 
 ## **How to Evaluate CMS130 DSTU3**
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
 * Patient "out" test (not included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000/$evaluate-measure?patient=denom-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/Measure/measure-EXM130-8.0.000/$evaluate-measure?patient=denom-EXM130&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
-[measurereport-EXM130-FHIR3-7.2.000-denom.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/denom-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-denom.json)
+[measurereport-EXM130-8.0.000-denom.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-8.0.000/denom-EXM130/measurereport-denom-EXM130-8.0.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
@@ -183,11 +183,11 @@ Denominator: true (count 1)
 Denominator Exclusion: false (count 0)
 
 * Patient "in" test (included in measure numerator):
-`GET: http://localhost:8080/cqf-ruler-dstu3/fhir/Measure/measure-EXM130-FHIR3-7.2.000/$evaluate-measure?patient=numer-EXM130-FHIR3&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/Measure/measure-EXM130-8.0.000/$evaluate-measure?patient=numer-EXM130&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
-[measurereport-EXM130-FHIR3-7.2.000-numer.json](https://raw.githubusercontent.com/DBCG/connectathon/master/fhir3/tests/EXM130_FHIR3-7.2.000/numer-EXM130-FHIR3/measurereport-EXM130-FHIR3-7.2.000-numer.json)
+[measurereport-EXM130-8.0.000-numer.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-8.0.000/numer-EXM130/measurereport-denom-EXM130-8.0.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
