@@ -88,8 +88,10 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 `Incorrect Content-Type header value of "text/plain" was provided in the request. A FHIR Content-Type is required for "EXTENDED_OPERATION_SERVER" operation.`
 
-**Note:** Instead of loading the content separately, as described below, you can access a premade Postman collection by clicking here:
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://www.getpostman.com/collections/0bf8f50f99a6240c7883).
+**Note:** Instead of loading the content separately, as described below, you can access a premade Postman collection:
+FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/e03eb59d35583f6d5c72)
+
+
 
 As of the time of the posting of the Postman collection, the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
 
