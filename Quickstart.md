@@ -1,13 +1,11 @@
 # **Introduction**
 
 This Quickstart can be used to:
-1. Start a FHIR server 
+1. Access a FHIR server 
+    * Use the hosted cqf-ruler sandbox
     * Clone and run cqf-ruler locally
     * Start a cqf-ruler docker container
     * Bring your own FHIR server
-***
-Alternatively, you can use the sandbox FHIR Server provided for the Connectathon at http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/.  Note: the sandbox only supports FHIR401.  You will need to host your own copy for work with FHIR3 or FHIR4.  The Postman collections provided defaults to these instances.  The _refresh scripts for the Connectathon repository also default to these instances.  **Don't forget to update them if you are editing content locally and running a local FHIR Server.**
-***
 
 2. Load and Run content on FHIR Server
     * CMS130 is used as an example in this Quickstart
@@ -16,9 +14,18 @@ Alternatively, you can use the sandbox FHIR Server provided for the Connectathon
 
 **Note:** Requests can be submitted via any tool or client that allows you to interact with an HTTP API. One popular client is Postman, available at https://www.getpostman.com/. 
 
-# Start a FHIR Server
+# Access a FHIR Server
 
-## **Option 1: Clone and run cqf-ruler locally**
+## **Option 1: Use the hosted cqf-ruler sandbox**
+
+Endpoint: http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/
+
+Note: the sandbox only supports FHIR401.  You will need to host your own copy for work with FHIR3 or FHIR4.  
+
+The _refresh scripts for the Connectathon repository default to the respective locations instances.  **Don't forget to update them if you are editing content locally and running a local FHIR 4.0.1 Server.**
+
+
+## **Option 2: Clone and run cqf-ruler locally**
 
 Pre-requisites:
 * Java JDK installed 
@@ -51,7 +58,7 @@ You can change the port with the jetty.http.port property:
 
 `mvn -Djetty.http.port=8081 jetty:run`
 
-## **Option 2: Start a cqf-ruler docker container**
+## **Option 3: Start a cqf-ruler docker container**
 
 Pre-requisites:
 * Docker installed 
