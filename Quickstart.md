@@ -86,7 +86,7 @@ FHIR Stu3 Measures
 FHIR R4/R4.0.1 Measures
 `http://localhost:8080/cqf-ruler-r4`
 
-## **Option 3: Bring your own FHIR server**
+## **Option 4: Bring your own FHIR server**
 
 FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir/measure-operation-evaluate-measure.html)
 
