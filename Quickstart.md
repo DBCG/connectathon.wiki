@@ -98,7 +98,7 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 **Note:** Instead of loading the content separately, as described below, you can access a premade Postman collection:
 
-FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/e03eb59d35583f6d5c72)
+FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.getpostman.com/collections/bac7725bf2d72431dd9b)
 
 
 FHIR4: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/bf54db3f15af6f230eee)
@@ -211,7 +211,7 @@ Denominator Exclusion: false (count 0)
 
 Follow the same steps above to load content for other measures and evaluate.  To evaluate for other measures, just replace the measure number with the measure you would like to run and the id of the test patient for the test case.
 
-The [ReadMe](https://github.com/DBCG/connectathon/blob/master/README.md) page includes availale measures and links for the bundles.  
+The [ReadMe](https://github.com/DBCG/connectathon/blob/master/README.md) page includes available measures and links for the bundles.  
 
 
 # Develop Content Locally
