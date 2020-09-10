@@ -98,13 +98,7 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 **Note:** Instead of loading the content separately, as described below, you can access a premade Postman collection:
 
-FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.getpostman.com/collections/bac7725bf2d72431dd9b)
-
-
-FHIR4: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/bf54db3f15af6f230eee)
-
-FHIR3: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/1bad4042f324a99efd92)
-
+FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ea94815f841752e55506)
 
 As of the time of the posting of the Postman collection, the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
 
@@ -118,31 +112,11 @@ Returning expected results from Postman collection:
     * EXM506
     * EXM529
 
-* R4
-    * EXM104
-    * EXM105
-    * EXM108
-    * EXM124
-    * EXM125
-    * EXM130
-    * EXM506
-
-* DSTU3
-    * EXM104
-    * EXM105
-    * EXM108
-    * EXM124
-    * EXM125
-    * EXM130
-    * EXM161
-    * EXM165
-    * EXM349
-
 ## **How to load Content for CMS130 DSTU3**
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
-[EXM130 Bundle](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-8.0.000/EXM130-8.0.000-bundle.json)
+[EXM130 Bundle](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-7.3.000/EXM130-7.3.000-bundle.json)
 
 Bundle Request:
 `POST: http://localhost:8080/cqf-ruler-r4/fhir`
@@ -150,8 +124,8 @@ Bundle Request:
 For more information on how to load resources into the cqf-ruler, refer to the following [wiki page](https://github.com/DBCG/cqf-ruler/wiki/Resource-Loading)
 
 The bundle linked above includes:
-* The [Measure](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-8.0.000/EXM130-8.0.000-files/measure-EXM130-8.0.000.json) resource for the definition of the EXM130 eCQM
-* The [Primary Library](https://github.com/DBCG/connectathon/blob/master/fhir401/input/resources/library/library-EXM130-8.0.000.json) resource for the population criteria of the EXM130 eCQM
+* The [Measure](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-7.3.000/EXM130-7.3.000-files/measure-EXM130-7.3.000.json) resource for the definition of the EXM130 eCQM
+* The [Primary Library](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-7.3.000/EXM130-7.3.000-files/library-EXM130-7.3.000.json) resource for the population criteria of the EXM130 eCQM
 * Dependent libraries referenced by the Primary Library necessary to evaluate the population criteria
 * ValueSet resources referenced by the primary library or any dependent libraries necessary to evaluate the population criteria
 * Test Cases in the form of MeasureReport and example patient data resources
@@ -159,8 +133,8 @@ The bundle linked above includes:
 To view the loaded resources, use an HTTP client to issue the following requests:
 
 ```
-GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM130-8.0.000
-GET: http://localhost:8080/cqf-ruler-r4/fhir/Library/library-EXM130-8.0.000
+GET: http://localhost:8080/cqf-ruler-r4/fhir/Measure/measure-EXM130-7.3.000
+GET: http://localhost:8080/cqf-ruler-r4/fhir/Library/library-EXM130-7.3.000
 GET: http://localhost:8080/cqf-ruler-r4/fhir/ValueSet
 GET: http://localhost:8080/cqf-ruler-r4/fhir/MeasureReport
 ```
