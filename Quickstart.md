@@ -98,7 +98,7 @@ These steps can be performed for any Measure. We'll be using the exm130 measure 
 
 **Note:** Instead of loading the content separately, as described below, you can access a premade Postman collection:
 
-FHIR401: [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ea94815f841752e55506)
+FHIR401: [Postman Collection]((https://github.com/DBCG/connectathon/blob/master/fhir401/docs/FHIR401.postman_collection.json)
 
 As of the time of the posting of the Postman collection, the following Measures return expected results.  The remaining entries are provided for convenience.  As the Postman collection may get out of sync with the repository, please check with the track lead for the current status.
 
