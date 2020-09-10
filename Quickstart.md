@@ -112,7 +112,7 @@ Returning expected results from Postman collection:
     * EXM506
     * EXM529
 
-## **How to load Content for CMS130 DSTU3**
+## **How to load Content for CMS130 401**
 
 Use an HTTP client to load the following Bundle into your local cqf-ruler instance:
 
@@ -147,7 +147,7 @@ Use an HTTP client (such as Postman) to execute the updateCodeSystems operation 
 
 `GET: http://localhost:8080/cqf-ruler-r4/fhir/$updateCodeSystems`
 
-## **How to Evaluate CMS130 DSTU3**
+## **How to Evaluate CMS130 401**
 
 Once all the content has been loaded (Measure, Libraries and test Bundles), run the following requests from an HTTP client:
 
@@ -156,7 +156,7 @@ Once all the content has been loaded (Measure, Libraries and test Bundles), run 
 
 The expected result is:
 
-[measurereport-EXM130-8.0.000-denom.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-8.0.000/denom-EXM130/measurereport-denom-EXM130-8.0.000-expectedresults.json)
+[measurereport-EXM130-7.3.000-denom.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-7.3.000/denom-EXM130/measurereport-denom-EXM130-7.3.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
@@ -167,11 +167,11 @@ Denominator: true (count 1)
 Denominator Exclusion: false (count 0)
 
 * Patient "in" test (included in measure numerator):
-`GET: http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/Measure/measure-EXM130-8.0.000/$evaluate-measure?patient=numer-EXM130&periodStart=2019-01-01&periodEnd=2019-12-31`
+`GET: http://cqm-sandbox.alphora.com/cqf-ruler-r4/fhir/Measure/measure-EXM130-7.3.000/$evaluate-measure?patient=numer-EXM130&periodStart=2019-01-01&periodEnd=2019-12-31`
 
 The expected result is:
 
-[measurereport-EXM130-8.0.000-numer.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-8.0.000/numer-EXM130/measurereport-numer-EXM130-8.0.000-expectedresults.json)
+[measurereport-EXM130-7.3.000-numer.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-7.3.000/numer-EXM130/measurereport-numer-EXM130-7.3.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
