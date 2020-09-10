@@ -156,7 +156,7 @@ Once all the content has been loaded (Measure, Libraries and test Bundles), run 
 
 The expected result is:
 
-[measurereport-EXM130-7.3.000-denom.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-7.3.000/denom-EXM130/measurereport-denom-EXM130-7.3.000-expectedresults.json)
+[measurereport-EXM130-7.3.000-denom.json](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-7.3.000/EXM130-7.3.000-files/measurereport-denom-EXM130-8.0.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
@@ -171,7 +171,7 @@ Denominator Exclusion: false (count 0)
 
 The expected result is:
 
-[measurereport-EXM130-7.3.000-numer.json](https://github.com/DBCG/connectathon/blob/master/fhir401/input/tests/EXM130-7.3.000/numer-EXM130/measurereport-numer-EXM130-7.3.000-expectedresults.json)
+[measurereport-EXM130-7.3.000-numer.json](https://github.com/DBCG/connectathon/blob/master/fhir401/bundles/EXM130-7.3.000/EXM130-7.3.000-files/measurereport-numer-EXM130-8.0.000-expectedresults.json)
 
 Initial Population: true (count: 1)
 
